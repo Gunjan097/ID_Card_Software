@@ -1,13 +1,12 @@
-// routes/superAdminRoutes.js
 import express from "express";
 import {
   superAdminLogin,
   createAdmin,
   getAdmins,
-  updateAdmin,
+  updateAdminPassword as updateAdmin,
   deleteAdmin,
 } from "../controllers/superAdminController.js";
-import { protectSuperAdmin } from "../middleware/authMiddleware.js";
+import { protectSuperAdmin } from "../middlewares/authMiddleware.js";
 
 const router = express.Router();
 
